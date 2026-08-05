@@ -4,7 +4,7 @@ function App() {
   const [message, setMessage] = useState("");
 
   useEffect(() => {
-    fetch("http://localhost:3000/api/message")
+    fetch("/api/message")
       .then((response) => response.text())
       .then((data) => {
         setMessage(data);
